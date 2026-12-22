@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FC MOBILE WORLD</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #071526;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+header {
+  background: linear-gradient(90deg,#006b43,#00b86b);
+  padding: 25px;
+}
+header h1 {
+  color: gold;
+  font-size: 30px;
+}
+nav {
+  background: #102b43;
+  padding: 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+.hero {
+  padding: 35px 10px;
+  background: linear-gradient(#123d50,#071526);
+}
+.hero h2 {
+  color: gold;
+  font-size: 27px;
+}
+.card {
+  background: #142d45;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #287b68;
+}
+.player {
+  display: inline-block;
+  background: linear-gradient(135deg,#c99b28,#fff0a1,#a76b16);
+  color: #17202a;
+  width: 135px;
+  padding: 15px 5px;
+  margin: 8px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+.player h2 {
+  font-size: 32px;
+}
+button {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+footer {
+  background: #006b43;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚽ FC MOBILE WORLD</h1>
+<p>عالم كرة القدم بين يديك</p>
+</header>
+
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#players">اللاعبون</a>
+<a href="#about">حول الموقع</a>
+</nav>
+
+<section class="hero">
+<h2>🏆 مرحباً بك في عالم النجوم</h2>
+<p>اكتشف أفضل لاعبي كرة القدم</p>
+</section>
+
+<div class="card" id="players">
+<h2>⭐ بطاقات اللاعبين</h2>
+
+<div class="player">
+<h2>99</h2>
+<h3>CR7</h3>
+<p>رونالدو</p>
+</div>
+
+<div class="player">
+<h2>98</h2>
+<h3>MESSI</h3>
+<p>ميسي</p>
+</div>
+
+<div class="player">
+<h2>97</h2>
+<h3>NEYMAR</h3>
+<p>نيمار</p>
+</div>
+
+<div class="player">
+<h2>99</h2>
+<h3>MBAPPE</h3>
+<p>مبابي</p>
+</div>
+</div>
+
+<div class="card" id="about">
+<h2>🔥 جرب الموقع</h2>
+<button onclick="alert('أهلاً بك في FC MOBILE WORLD!')">
+اضغط هنا
+</button>
+</div>
+
+<footer>
+<p>FC MOBILE WORLD © 2026</p>
+</footer>
+
+</body>
+</html>
